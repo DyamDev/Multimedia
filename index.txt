@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ingeniería en Telecomunicaciones - Desarrollo Web</title>
+</head>
+<body style="background-color: #2F2F2F; color: #FFFFFF; font-family: Arial, sans-serif; margin: 0; padding: 0;">
+  <!-- Logo en la parte superior -->
+  <header style="text-align: center; padding: 20px; background-color: #1C1C1C;">
+    <img src="logo_icono_vertical_blanco.png" alt="Logo de la institución" width="120" style="display:block; margin: 0 auto 10px;">
+    <h1 style="margin: 0; font-size: 28px;">Ingeniería en Telecomunicaciones</h1>
+  </header>
+
+  <main style="max-width: 800px; margin: 40px auto; padding: 20px; background-color: #3A3A3A; border-radius: 10px;">
+    <h2 style="color: #FFD700; font-size: 22px; border-bottom: 2px solid #FFD700; padding-bottom: 5px;">Desarrollo de Páginas Web</h2>
+    <p style="line-height: 1.6; text-align: justify;">
+      La carrera fomenta el aprendizaje en el área de desarrollo de aplicaciones y páginas web,
+      integrando tecnologías modernas para la construcción de soluciones digitales que 
+      favorecen la comunicación y la conectividad.
+    </p>
+
+    <h2 style="color: #FFD700; font-size: 22px; border-bottom: 2px solid #FFD700; padding-bottom: 5px;">Misión</h2>
+    <p style="line-height: 1.6; text-align: justify;">
+      Formar profesionales con competencias en telecomunicaciones y desarrollo web,
+      capaces de crear plataformas digitales innovadoras que aporten al avance tecnológico.
+    </p>
+
+    <h2 style="color: #FFD700; font-size: 22px; border-bottom: 2px solid #FFD700; padding-bottom: 5px;">Visión</h2>
+    <p style="line-height: 1.6; text-align: justify;">
+      Ser un programa líder en la formación de ingenieros que combinen la experiencia en
+      telecomunicaciones y el desarrollo de páginas web, impactando de manera positiva en
+      la transformación digital de la sociedad.
+    </p>
+  </main>
+
+  <section style="max-width: 800px; margin: 40px auto; padding: 20px; background-color: #444; border-radius: 10px;">
+    <h2 style="color: #FFD700; font-size: 22px; border-bottom: 2px solid #FFD700; padding-bottom: 5px;">Formatos de Imagen</h2>
+    <p>Ejemplos del mismo logo en distintos formatos:</p>
+    
+    <div style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; align-items: center;">
+      <figure style="text-align: center;">
+        <img src="./logo_icono_vertical_blanco.jpg" alt="Logo JPG" width="120">
+        <figcaption style="margin-top: 5px;">JPG</figcaption>
+      </figure>
+
+      <figure style="text-align: center;">
+        <img src="logo_icono_vertical_blanco.png" alt="Logo PNG" width="120">
+        <figcaption style="margin-top: 5px;">PNG</figcaption>
+      </figure>
+
+      <figure style="text-align: center;">
+        <img src="logo_icono_vertical_blanco.svg" alt="Logo SVG" width="120">
+        <figcaption style="margin-top: 5px;">SVG</figcaption>
+      </figure>
+
+      <figure style="text-align: center;">
+        <!-- Nota: PDF no puede mostrarse con <img>, se usa <embed> -->
+        <embed src="logo_icono_vertical_blanco.pdf" type="application/pdf" width="120" height="120">
+        <figcaption style="margin-top: 5px;">PDF</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <footer style="text-align: center; padding: 15px; background-color: #1C1C1C; font-size: 14px; color: #AAAAAA;">
+    &copy; 2025 Ingeniería en Telecomunicaciones
+  </footer>
+</body>
+</html>
+Ingeniería en Telecomunicaciones - Desarrollo Web
+
+Desarrollo de Páginas Web
+La carrera fomenta el aprendizaje en el área de desarrollo de aplicaciones y páginas web,
+integrando tecnologías modernas para la construcción de soluciones digitales que 
+favorecen la comunicación y la conectividad.
+
+Misión
+Formar profesionales con competencias en telecomunicaciones y desarrollo web,
+capaces de crear plataformas digitales innovadoras que aporten al avance tecnológico.
+
+Visión
+Ser un programa líder en la formación de ingenieros que combinen la experiencia en
+telecomunicaciones y el desarrollo de páginas web, impactando de manera positiva en
+la transformación digital de la sociedad.
+
+Formatos de Imagen
+- logo_icono_vertical_blanco.jpg (JPG)
+- logo_icono_vertical_blanco.png (PNG)
+- logo_icono_vertical_blanco.svg (SVG)
+- logo_icono_vertical_blanco.pdf (PDF)
